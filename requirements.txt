@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+nltk
+networkx
+node2vec
+matplotlib
+seaborn
+tqdm
+joblib
